@@ -279,9 +279,9 @@ checksum = "384b8ab6d37215f3c5301a95a4accb5d64aa607f1fcb26a11b5303878451b4fe"
 
 [[package]]
 name = "panache-parser"
-version = "0.38.0"
+version = "0.38.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "468c4f13b568aa411895ed2fb877738d51865148c90efe8dd0d24ffb632a97a4"
+checksum = "f02258daafa09fda6f4eb4567a46e814e7f0a97b118e64d2a6ce5edc9833df3e"
 dependencies = [
  "entities",
  "log",
